@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 const NAV_LINKS = ["Projects", "Skills", "Experience", "Education"];
 
@@ -36,6 +37,12 @@ export default function Navbar() {
               {item}
             </a>
           ))}
+          <Link
+            href="/resume"
+            className="text-slate-400 hover:text-white transition-colors"
+          >
+            Resume
+          </Link>
           <a
             href="mailto:parkhyunjun1128@gmail.com"
             className="px-5 py-2 rounded-full bg-violet-600 hover:bg-violet-500 text-white transition-colors"
