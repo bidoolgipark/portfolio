@@ -4,22 +4,17 @@ const SKILL_GROUPS = [
   {
     label: "Languages",
     color: "violet" as const,
-    skills: ["Python", "Java", "TypeScript", "HTML/CSS"],
+    skills: ["Python", "Java"],
   },
   {
     label: "Frameworks & Libraries",
     color: "cyan" as const,
-    skills: ["React", "Next.js", "FastAPI", "Pandas", "PyTorch", "Tailwind CSS"],
+    skills: ["HTML", "Pandas", "PyTorch"],
   },
   {
-    label: "Data & Databases",
+    label: "Computer",
     color: "amber" as const,
-    skills: ["PostgreSQL", "Supabase", "Excel", "Power BI", "Matplotlib"],
-  },
-  {
-    label: "Tools & APIs",
-    color: "pink" as const,
-    skills: ["Mapbox", "MTA GTFS API", "Git", "Vite"],
+    skills: ["Microsoft Excel", "Microsoft PowerPoint", "Microsoft Word"],
   },
   {
     label: "Spoken Languages",
